@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173f38">
+  <meta name="description" content="Wuzhou Together is a multi-city network connecting international visitors with international student volunteers for free cultural exchange. Starting in Wuhan, growing city by city.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:site_name" content="Wuzhou Together">
+  <meta property="og:title" content="Wuzhou Together — Arrive curious. Meet someone who gets it.">
+  <meta property="og:description" content="A multi-city nonprofit cultural companionship network built around shared language, local student knowledge and mutual consent.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:image" content="assets/images/wuzhou-together-social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Wuzhou Together — Arrive curious. Meet someone who gets it. Wuhan city skyline.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wuzhou Together — Cultural companionship in China">
+  <meta name="twitter:description" content="A multi-city network. Shared language. Local student knowledge. Voluntary cultural exchange.">
+  <meta name="twitter:image" content="assets/images/wuzhou-together-social.jpg">
+  <title>Wuzhou Together — Multi-city cultural companionship in China</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://tiles.mapterhorn.com" crossorigin>
+  <link rel="preconnect" href="https://a.tile.openstreetmap.org" crossorigin>
+  <link rel="preload" href="assets/images/china-network-map.svg" as="image">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap">
+  <link rel="stylesheet" href="assets/vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="styles.css?v=13">
+  <link rel="stylesheet" href="pages.css?v=13">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebSite","name":"Wuzhou Together","alternateName":"五洲同行","description":"A multi-city nonprofit international student network for voluntary cultural companionship, starting with Wuhan.","inLanguage":["en","zh-CN"]}
+  </script>
+  <script src="script.js?v=14" defer></script>
+  <script src="cities.js?v=14" defer></script>
+  <script type="module" src="map-home.js?v=14"></script>
+</head>
+<body data-title-en="Wuzhou Together — Multi-city cultural companionship in China" data-title-zh="五洲同行 — 多城市国际文化交流与互助">
+  <wuzhou-header active="home"></wuzhou-header>
+  <main id="main">
+    <section class="map-hero" id="home">
+      <svg class="hero-contours" viewBox="0 0 900 500" aria-hidden="true"><g fill="none" stroke="#28746c" stroke-width="1.4"><path d="M-40 120C110 20 210 220 360 110S650 20 940 130"/><path d="M-30 170C130 70 230 270 390 160S680 70 950 180"/><path d="M-20 220C150 120 250 320 420 210S710 120 960 230"/><path d="M-10 270C170 170 270 370 450 260S740 170 970 280"/><path d="M0 320C190 220 290 420 480 310S770 220 980 330"/><path d="M10 370C210 270 310 470 510 360S800 270 990 380"/><path d="M20 420C230 320 330 520 540 410S830 320 1000 430"/></g></svg>
+      <div class="hero-ribbon" aria-hidden="true">CITIES ARE PEOPLE</div>
+      <div class="hero-stamp" aria-hidden="true"><span>GO!</span><small>EXPLORE</small></div>
+      <div class="map-hero-top reveal">
+        <div class="map-hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-en="EXPLORE THE NETWORK" data-zh="探索城市网络">EXPLORE THE NETWORK</span></p>
+          <h1><span data-en="Find your city." data-zh="找到你的城市。">Find your city.</span><span class="serif-accent" data-en="Meet your people." data-zh="遇见你的同伴。">Meet your people.</span></h1>
+          <p class="hero-description" data-en="A bright, open map of cultural connections. Explore cities and the universities where international students study, then start a conversation that feels familiar." data-zh="一张明亮、开放的文化交流地图。探索城市与国际学生就读的高校，从熟悉的语言和文化背景开始一次对话。">A bright, open map of cultural connections. Explore cities and the universities where international students study, then start a conversation that feels familiar.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#network-map"><span data-en="Explore the map" data-zh="探索地图">Explore the map</span><span aria-hidden="true">↓</span></a>
+            <a class="button button-outline-dark" href="get-started.html?type=volunteer"><span data-en="Become a volunteer" data-zh="成为学生志愿者">Become a volunteer</span><span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-assurances" aria-label="Participation principles"><span data-en="No fees" data-zh="不收取费用">No fees</span><span data-en="Mutual consent" data-zh="双方自愿确认">Mutual consent</span><span data-en="Your own plans" data-zh="自主安排活动">Your own plans</span></div>
+        </div>
+        <div class="map-hero-side">
+          <a class="city-spotlight" href="city.html?city=wuhan" aria-label="Explore Wuhan">
+            <img src="assets/images/wuhan-hero-900.jpg" alt="Wuhan skyline, the Yangtze River and Yellow Crane Tower" data-alt-en="Wuhan skyline, the Yangtze River and Yellow Crane Tower" data-alt-zh="武汉城市天际线、长江与黄鹤楼" width="900" height="569" fetchpriority="high">
+            <span class="spotlight-shade"></span><span class="spotlight-copy"><small data-en="FIRST CITY TO EXPLORE" data-zh="首个探索城市">FIRST CITY TO EXPLORE</small><strong>Wuhan</strong><span data-en="Rivers, neighborhoods and everyday student life ↗" data-zh="江河、街区与真实的学生生活 ↗">Rivers, neighborhoods and everyday student life ↗</span><em>Image: China Daily HK</em></span>
+          </a>
+          <div class="map-hero-stats" aria-label="Network overview"><div><strong>10</strong><span data-en="CITY DIRECTIONS" data-zh="城市方向">CITY DIRECTIONS</span></div><div><strong>37</strong><span data-en="REPRESENTATIVE UNIVERSITIES" data-zh="代表性高校">REPRESENTATIVE UNIVERSITIES</span></div><div><strong>01</strong><span data-en="FIRST PILOT · WUHAN" data-zh="首个试点 · 武汉">FIRST PILOT · WUHAN</span></div></div>
+        </div>
+      </div>
+
+      <div class="map-workspace reveal reveal-delay">
+        <div class="map-toolbar">
+          <label class="map-search"><span aria-hidden="true">⌕</span><input id="network-search" type="search" placeholder="Search a city or university" data-placeholder-en="Search a city or university" data-placeholder-zh="搜索城市或大学" data-aria-en="Search a city or university" data-aria-zh="搜索城市或大学" aria-label="Search a city or university" autocomplete="off"><span class="search-shortcut" aria-hidden="true">/</span></label>
+          <div class="map-view-toggle" aria-label="Choose view"><button type="button" id="map-view-button" aria-pressed="true" data-en="Map view" data-zh="地图视图">Map view</button><button type="button" id="list-view-button" aria-pressed="false" data-en="List view" data-zh="列表视图">List view</button></div>
+        </div>
+        <div class="search-results" id="search-results" hidden></div>
+        <div class="map-layout">
+          <div class="map-canvas" id="network-map">
+            <div class="map-3d" id="map-3d" role="application" aria-label="Interactive 3D terrain map of China"></div>
+            <div class="map-loading" id="map-loading"><span class="loading-orbit" aria-hidden="true"></span><strong data-en="Loading 3D terrain…" data-zh="正在加载三维地形……">Loading 3D terrain…</strong></div>
+            <img class="map-fallback" src="assets/images/china-network-map.svg" alt="Fallback map of the Wuzhou Together city network" width="1000" height="700" hidden>
+            <div class="map-instructions"><span data-en="Drag to rotate · Scroll to zoom · Ctrl + drag to tilt" data-zh="拖动旋转 · 滚轮缩放 · Ctrl + 拖动倾斜">Drag to rotate · Scroll to zoom · Ctrl + drag to tilt</span></div>
+            <div class="map-cartouche" aria-hidden="true"><span>A landscape of encounters</span><small lang="zh">山水为卷 · 城市为诗</small></div>
+            <div class="map-legend"><span><i class="legend-pilot"></i><span data-en="First pilot" data-zh="首个试点">First pilot</span></span><span><i class="legend-future"></i><span data-en="Future interest" data-zh="后续意向">Future interest</span></span></div>
+          </div>
+          <div class="map-hint" id="map-hint"><span class="hint-icon" aria-hidden="true">＋</span><div><strong data-en="Select a city on the map" data-zh="点击地图上的城市">Select a city on the map</strong><p data-en="Its universities and participation options will appear here." data-zh="这里将显示该城市的高校与参与方式。">Its universities and participation options will appear here.</p></div></div>
+          <aside class="city-panel" id="city-panel" aria-live="polite" hidden>
+            <button class="panel-close" id="panel-close" type="button" data-aria-en="Close university panel" data-aria-zh="关闭高校面板" aria-label="Close university panel">×</button>
+            <div class="city-panel-top"><span class="city-status pilot" id="panel-status">First pilot · Preparing</span><span class="panel-code" id="panel-code">WH</span><h2 id="panel-city-name">Wuhan</h2><p id="panel-tagline">River crossings, neighborhood stories and everyday student life.</p></div>
+            <div class="panel-tabs" role="tablist" aria-label="City information"><button type="button" class="is-active" data-panel-tab="guide" role="tab" aria-selected="true" data-en="City guide" data-zh="城市指南">City guide</button><button type="button" data-panel-tab="universities" role="tab" aria-selected="false" data-en="Universities" data-zh="高校">Universities</button></div>
+            <div class="panel-guide" id="panel-guide"><section class="local-section city-gallery-section"><div class="local-heading"><span class="local-icon" aria-hidden="true">C</span><h3 data-en="Picture the city" data-zh="看见城市">Picture the city</h3></div><div class="city-gallery" id="panel-gallery"></div><p class="local-click-hint" data-en="Choose any photo, food or place to open its illustrated story." data-zh="点击任意图片、美食或地点，查看图文详情。">Choose any photo, food or place to open its illustrated story.</p></section><section class="local-section"><div class="local-heading"><span class="local-icon" aria-hidden="true">F</span><h3 data-en="Food to talk about" data-zh="值得聊的城市美食">Food to talk about</h3></div><div class="local-tags" id="panel-foods"></div></section><section class="local-section"><div class="local-heading"><span class="local-icon" aria-hidden="true">P</span><h3 data-en="Places & culture" data-zh="街区与文化体验">Places & culture</h3></div><div class="local-tags local-places" id="panel-places"></div></section><p class="local-disclaimer" data-en="Conversation prompts, not a packaged itinerary or paid tour." data-zh="仅作文化交流话题，不是打包行程或收费旅行团。">Conversation prompts, not a packaged itinerary or paid tour.</p></div>
+            <div class="panel-universities" id="panel-universities" hidden><div class="panel-section-heading"><h3 data-en="Representative universities" data-zh="代表性高校">Representative universities</h3><span id="panel-count">04</span></div><p class="panel-note" data-en="Universities with international student communities to explore for volunteer outreach. Inclusion does not imply partnership or volunteer availability." data-zh="这些高校拥有国际学生社群，可作为志愿联络的探索方向，但不代表合作授权或已有志愿者。">Universities with international student communities to explore for volunteer outreach. Inclusion does not imply partnership or volunteer availability.</p><div class="university-list" id="panel-university-list"></div></div>
+            <div class="panel-actions"><a class="text-link" id="panel-city-link" href="city.html?city=wuhan"><span data-en="Explore city" data-zh="探索城市">Explore city</span><span>↗</span></a><a class="button button-primary" id="panel-register" href="get-started.html?type=visitor&city=wuhan"><span data-en="Register interest" data-zh="登记意向">Register interest</span><span>→</span></a></div>
+          </aside>
+        </div>
+        <div class="map-directory" id="city-directory" hidden></div>
+      </div>
+      <p class="map-data-note"><span data-en="Terrain: Mapterhorn · Rivers, lakes and fallback: Natural Earth, public domain. Universities are representative outreach candidates, not confirmed partners." data-zh="地形：Mapterhorn；河湖与降级图：Natural Earth 公共领域。高校仅为代表性联络对象，并非已确认合作伙伴。">Terrain: Mapterhorn · Rivers, lakes and fallback: Natural Earth, public domain. Universities are representative outreach candidates, not confirmed partners.</span></p>
+    </section>
+
+    <section class="principles-strip" aria-label="Project highlights">
+      <div><strong>01</strong><span data-en="A multi-city vision" data-zh="多城市网络愿景">A multi-city vision</span><small data-en="One shared model, local student knowledge" data-zh="统一模式，本地学生视角">One shared model, local student knowledge</small></div>
+      <div><strong>02</strong><span data-en="People, not products" data-zh="连接人，而非销售产品">People, not products</span><small data-en="No tours or travel packages" data-zh="不提供旅行团或旅游产品">No tours or travel packages</small></div>
+      <div><strong>03</strong><span data-en="Exchange goes both ways" data-zh="交流是双向的">Exchange goes both ways</span><small data-en="Visitors and students connect equally" data-zh="游客与留学生平等交流">Visitors and students connect equally</small></div>
+    </section>
+
+    <section class="section home-cities">
+      <div class="home-cities-heading reveal">
+        <div><p class="section-kicker">01 / <span data-en="THE CITY NETWORK" data-zh="城市网络">THE CITY NETWORK</span></p><h2 data-en="One network. Many local worlds." data-zh="一个网络，连接不同的城市生活。">One network. Many local worlds.</h2></div>
+        <p data-en="Wuhan is our first pilot city, not the whole project. Explore future cities and join the interest list for the place you plan to visit." data-zh="武汉是首个试点城市，但不是项目的全部。探索后续城市，并为你计划前往的城市登记意向。">Wuhan is our first pilot city, not the whole project. Explore future cities and join the interest list for the place you plan to visit.</p>
+      </div>
+      <div class="city-preview-grid">
+        <a class="city-preview-card reveal" href="city.html?city=wuhan"><span class="city-index">01</span><span class="city-status pilot" data-en="First pilot city" data-zh="首个试点城市">First pilot city</span><div><h3>Wuhan</h3><p data-en="Rivers, neighborhoods and everyday student life." data-zh="江河、街区与真实的学生生活。">Rivers, neighborhoods and everyday student life.</p></div><span class="city-arrow">↗</span></a>
+        <a class="city-preview-card reveal" href="city.html?city=beijing"><span class="city-index">02</span><span class="city-status" data-en="Future interest list" data-zh="未来意向登记">Future interest list</span><div><h3>Beijing</h3><p data-en="History, design and contemporary campus culture." data-zh="历史、设计与当代校园文化。">History, design and contemporary campus culture.</p></div><span class="city-arrow">↗</span></a>
+        <a class="city-preview-card reveal" href="city.html?city=chengdu"><span class="city-index">03</span><span class="city-status" data-en="Future interest list" data-zh="未来意向登记">Future interest list</span><div><h3>Chengdu</h3><p data-en="Food, teahouse culture and a slower city rhythm." data-zh="美食、茶馆文化与从容的城市节奏。">Food, teahouse culture and a slower city rhythm.</p></div><span class="city-arrow">↗</span></a>
+        <a class="city-preview-card reveal" href="city.html?city=hangzhou"><span class="city-index">04</span><span class="city-status" data-en="Future interest list" data-zh="未来意向登记">Future interest list</span><div><h3>Hangzhou</h3><p data-en="Lake culture, tea and creative communities." data-zh="湖泊文化、茶与创意社群。">Lake culture, tea and creative communities.</p></div><span class="city-arrow">↗</span></a>
+      </div>
+      <div class="home-network-link"><a class="button button-dark" href="cities.html"><span data-en="Explore all ten cities" data-zh="探索全部十座城市">Explore all ten cities</span><span>→</span></a></div>
+    </section>
+
+    <section class="section how-section" id="how">
+      <div class="how-heading reveal">
+        <p class="section-kicker section-kicker-light">02 / <span data-en="A SHARED STARTING POINT" data-zh="从共同点开始">A SHARED STARTING POINT</span></p>
+        <h2 data-en="A simple introduction. A connection you own." data-zh="一次简单的介绍，一段由你主导的连接。">A simple introduction. A connection you own.</h2>
+        <p data-en="We facilitate voluntary introductions. You and your companion decide whether to connect and what to do." data-zh="我们促进双方自愿建立联系。是否交流、如何活动，都由你和伙伴共同决定。">We facilitate voluntary introductions. You and your companion decide whether to connect and what to do.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step reveal"><span class="step-number">01</span><div><h3 data-en="Choose your city" data-zh="选择目的城市">Choose your city</h3><p data-en="Start with Wuhan or join a future city interest list." data-zh="选择武汉试点，或登记后续城市意向。">Start with Wuhan or join a future city interest list.</p></div></article>
+        <article class="step reveal"><span class="step-number">02</span><div><h3 data-en="Share your needs" data-zh="分享你的需求">Share your needs</h3><p data-en="Tell us your language, dates and interests." data-zh="告诉我们你的语言、日期与兴趣。">Tell us your language, dates and interests.</p></div></article>
+        <article class="step reveal"><span class="step-number">03</span><div><h3 data-en="Both sides agree" data-zh="双方自愿确认">Both sides agree</h3><p data-en="Contacts are shared only after mutual confirmation." data-zh="仅在双方确认后交换联系方式。">Contacts are shared only after mutual confirmation.</p></div></article>
+        <article class="step reveal"><span class="step-number">04</span><div><h3 data-en="Meet your way" data-zh="按你们的方式见面">Meet your way</h3><p data-en="Plan independently and meet in a public place." data-zh="自主安排，在公共场所见面。">Plan independently and meet in a public place.</p></div></article>
+      </div>
+      <div class="matching-note reveal"><span class="matching-label" data-en="CLEAR FROM THE START" data-zh="从一开始就清晰透明">CLEAR FROM THE START</span><p data-en="No professional guiding, no tour groups, no matching guarantee. If an exact match is unavailable, alternatives are offered only with your consent." data-zh="不提供专业导游或旅行团，也不保证匹配成功。没有完全匹配的人选时，只会在征得你同意后提供其他选择。">No professional guiding, no tour groups, no matching guarantee. If an exact match is unavailable, alternatives are offered only with your consent.</p><a class="text-link" href="how-it-works.html"><span data-en="See the full process" data-zh="查看完整流程">See the full process</span><span>→</span></a></div>
+    </section>
+
+    <section class="section community-section" id="community">
+      <div class="community-image reveal">
+        <img src="assets/images/wuhan-hero.jpg" srcset="assets/images/wuhan-hero-900.jpg 900w, assets/images/wuhan-hero.jpg 1800w" sizes="(max-width: 600px) calc(100vw - 52px), (max-width: 860px) 80vw, 42vw" alt="Wuhan skyline and Yellow Crane Tower" data-alt-en="Wuhan skyline and Yellow Crane Tower" data-alt-zh="武汉城市天际线与黄鹤楼" width="1800" height="1137" loading="lazy" decoding="async">
+        <span class="vertical-caption" data-en="WUHAN FIRST. MANY CITIES NEXT." data-zh="从武汉开始，连接更多城市。">WUHAN FIRST. MANY CITIES NEXT.</span>
+        <p class="photo-credit" data-en="Wuhan · Image: China Daily HK" data-zh="武汉 · 图片来源：China Daily HK">Wuhan · Image: China Daily HK</p>
+      </div>
+      <div class="community-copy reveal">
+        <p class="section-kicker">03 / <span data-en="TWO WAYS TO JOIN" data-zh="两种参与方式">TWO WAYS TO JOIN</span></p>
+        <h2 data-en="One meetup. Two new perspectives." data-zh="一次相遇，两种新的视角。">One meetup. Two new perspectives.</h2>
+        <p class="community-intro" data-en="This is not one-way help. Visitors gain a local perspective; students share their culture and the city they experience every day." data-zh="这不是单向帮助。游客获得本地视角，学生则分享自己的文化和每天生活的城市。">This is not one-way help. Visitors gain a local perspective; students share their culture and the city they experience every day.</p>
+        <div class="audience-block"><span class="audience-tag" data-en="FOR VISITORS" data-zh="给国际游客">FOR VISITORS</span><ul><li data-en="Communicate through a shared language" data-zh="用熟悉的语言自然沟通">Communicate through a shared language</li><li data-en="Ask practical questions about everyday life" data-zh="了解真实的城市日常">Ask practical questions about everyday life</li></ul><a class="text-link" href="visitors.html"><span data-en="Explore the visitor experience" data-zh="了解访客体验">Explore the visitor experience</span><span>→</span></a></div>
+        <div class="audience-block"><span class="audience-tag" data-en="FOR INTERNATIONAL STUDENTS" data-zh="给国际学生">FOR INTERNATIONAL STUDENTS</span><ul><li data-en="Participate flexibly around your studies" data-zh="在学习之余灵活参与">Participate flexibly around your studies</li><li data-en="Build intercultural communication experience" data-zh="积累跨文化交流经验">Build intercultural communication experience</li></ul><a class="text-link" href="volunteers.html"><span data-en="See how volunteering works" data-zh="了解志愿参与方式">See how volunteering works</span><span>→</span></a></div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="final-cta-inner reveal">
+        <span class="cta-overline" data-en="YOUR NEXT CONVERSATION STARTS HERE" data-zh="让下一段对话，从这里开始">YOUR NEXT CONVERSATION STARTS HERE</span>
+        <h2 data-en="A city is places. A journey is people." data-zh="城市由地点构成，旅程因人而不同。">A city is places. A journey is people.</h2>
+        <p data-en="Choose your city and tell us who you are. Wuhan pilot request or future city interest list — there is one clear place to begin." data-zh="选择城市并告诉我们你是谁。无论是武汉试点需求还是后续城市意向，都可以从这里开始。">Choose your city and tell us who you are. Wuhan pilot request or future city interest list — there is one clear place to begin.</p>
+        <div class="final-actions"><a class="button button-light" href="get-started.html?type=visitor"><span data-en="I’m a visitor" data-zh="我是国际游客">I’m a visitor</span><span>↗</span></a><a class="button button-outline-light" href="get-started.html?type=volunteer"><span data-en="I’m a student" data-zh="我是国际学生">I’m a student</span><span>→</span></a></div>
+      </div>
+    </section>
+  </main>
+  <dialog class="experience-dialog" id="experience-dialog" aria-labelledby="experience-title">
+    <button class="experience-close" id="experience-close" type="button" data-aria-en="Close illustrated story" data-aria-zh="关闭图文详情" aria-label="Close illustrated story">×</button>
+    <div class="experience-media"><img id="experience-image" alt="" hidden><div class="experience-image-note" id="experience-image-note">Loading photo and story…</div><a class="experience-media-caption" id="experience-image-caption" href="assets/data/image-credits.json" target="_blank" rel="noopener noreferrer" hidden></a></div>
+    <div class="experience-copy"><span class="experience-category" id="experience-category">City culture</span><h2 id="experience-title">Explore the city</h2><p id="experience-description"></p><a class="text-link" id="experience-source" href="https://en.wikipedia.org/" target="_blank" rel="noopener noreferrer"><span data-en="Read the related article" data-zh="查看相关介绍条目">Read the related article</span><span>↗</span></a><small data-en="Images are bundled locally with separate credits. Wikipedia text is optional; local conversation guidance remains available offline." data-zh="图片已本地化并单独标注来源；百科文字仅作补充，离线时仍保留本地交流提示。">Images are bundled locally with separate credits. Wikipedia text is optional; local conversation guidance remains available offline.</small></div>
+  </dialog>
+  <wuzhou-footer></wuzhou-footer>
+</body>
+</html>

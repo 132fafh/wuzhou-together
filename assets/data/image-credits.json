@@ -1,0 +1,138 @@
+{
+  "note": "Images are bundled locally for reliable display. Creator and license details are available on each linked source page; licenses vary by image. Wikipedia article text is CC BY-SA 4.0. Do not infer project endorsement from these sources.",
+  "labelTexture": {
+    "file": "assets/images/map-label-texture.jpg",
+    "title": "Dwelling in the Fuchun Mountains, detail",
+    "artist": "Huang Gongwang, Yuan dynasty, 1348–1351",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Huang_Gongwang._Dwelling_in_the_Fuchun_Mountains._detail._National_Palace_Museum,_Taipei.jpg"
+  },
+  "pageTexture": {
+    "file": "assets/images/page-paper.jpg",
+    "title": "Aged parchment paper texture",
+    "license": "Pixabay Content License",
+    "source": "https://pixabay.com/illustrations/paper-background-vintage-beige-old-1564393/"
+  },
+  "cityImages": {
+    "wuhan": {
+      "file": "assets/images/cities/wuhan.jpg",
+      "source": "Original project PPT, credited there to China Daily HK"
+    },
+    "beijing": {
+      "file": "assets/images/cities/beijing.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Beijing_view_from_Jingshan_Park_-_Flickr.jpg"
+    },
+    "xian": {
+      "file": "assets/images/cities/xian.jpg",
+      "source": "https://en.wikipedia.org/wiki/Xi%27an"
+    },
+    "chengdu": {
+      "file": "assets/images/cities/chengdu.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg"
+    },
+    "chongqing": {
+      "file": "assets/images/cities/chongqing.png",
+      "source": "Original project PPT, Chaotianmen and the Chongqing skyline"
+    },
+    "guangzhou": {
+      "file": "assets/images/cities/guangzhou.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Guangzhou_skyline.jpg"
+    },
+    "hangzhou": {
+      "file": "assets/images/cities/hangzhou.jpg",
+      "source": "https://en.wikipedia.org/wiki/Hangzhou"
+    },
+    "jingzhou": {
+      "file": "assets/images/cities/jingzhou.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%8D%8A%E5%B7%9E%E5%8F%A4%E5%9F%8E_hIstorical_city_wall_of_Jingzhou_-_panoramio.jpg"
+    },
+    "nanjing": {
+      "file": "assets/images/cities/nanjing.jpg",
+      "source": "https://en.wikipedia.org/wiki/Nanjing"
+    },
+    "shanghai": {
+      "file": "assets/images/cities/shanghai.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Shanghai_skyline_from_the_bund.jpg"
+    }
+  },
+  "placeImages": {
+    "assets/images/experiences/wuhan-yellow-crane.jpg": "https://pixabay.com/photos/wuhan-china-wuhan-china-city-5102207/",
+    "assets/images/experiences/wuhan-east-lake.jpg": "https://commons.wikimedia.org/wiki/File:Wuhan_East_Lake_02.jpg",
+    "assets/images/experiences/beijing-palace.jpg": "https://en.wikipedia.org/wiki/Palace_Museum",
+    "assets/images/experiences/beijing-temple.jpg": "https://en.wikipedia.org/wiki/Temple_of_Heaven",
+    "assets/images/experiences/chengdu-peoples-park.jpg": "https://en.wikipedia.org/wiki/People%27s_Park_(Chengdu)",
+    "assets/images/experiences/chengdu-jinli.jpg": "https://en.wikipedia.org/wiki/Jinli",
+    "assets/images/experiences/chongqing-hongya.jpg": "https://en.wikipedia.org/wiki/Hongya_Cave",
+    "assets/images/experiences/chongqing-liziba.png": "https://en.wikipedia.org/wiki/Liziba_station",
+    "assets/images/experiences/guangzhou-shamian.jpg": "https://en.wikipedia.org/wiki/Shamian",
+    "assets/images/experiences/guangzhou-chen-clan.jpg": "https://en.wikipedia.org/wiki/Chen_Clan_Ancestral_Hall",
+    "assets/images/experiences/xian-pagoda.jpg": "https://commons.wikimedia.org/wiki/File:Giant_Wild_Goose_Pagoda.jpg",
+    "assets/images/experiences/xian-muslim.jpg": "https://zh.wikipedia.org/wiki/%E5%9B%9E%E6%B0%91%E8%A1%97",
+    "assets/images/experiences/hangzhou-west-lake.jpg": "https://commons.wikimedia.org/wiki/File:West_Lake,_Hangzhou.jpg",
+    "assets/images/experiences/hangzhou-xixi.jpg": "https://en.wikipedia.org/wiki/Hangzhou",
+    "assets/images/experiences/jingzhou-wall.jpg": "https://commons.wikimedia.org/wiki/File:%E8%8D%8A%E5%B7%9E%E5%8F%A4%E5%9F%8E_hIstorical_city_wall_of_Jingzhou_-_panoramio.jpg",
+    "assets/images/experiences/jingzhou-binyang.jpg": "https://commons.wikimedia.org/wiki/File:%E8%8D%86%E5%B7%9E%E5%8F%A4%E5%9F%8E%E5%AE%BE%E9%98%B3%E6%A5%BC.jpg",
+    "assets/images/experiences/jingzhou-guanyu.jpg": "https://commons.wikimedia.org/wiki/File:Guan_Yu_Statue.jpg",
+    "assets/images/experiences/nanjing-sun.jpg": "https://en.wikipedia.org/wiki/Nanjing",
+    "assets/images/experiences/nanjing-fuzimiao.jpg": "https://en.wikipedia.org/wiki/Nanjing",
+    "assets/images/experiences/shanghai-bund.jpg": "https://commons.wikimedia.org/wiki/File:The_Bund_at_night.jpg",
+    "assets/images/experiences/shanghai-yu.jpg": "https://commons.wikimedia.org/wiki/File:Shanghai,_Yu_Garden.jpg",
+    "assets/images/experiences/wuhan-jianghan.jpg": "https://en.wikipedia.org/wiki/Jianghan_Road",
+    "assets/images/experiences/wuhan-riverfront.jpg": "https://en.wikipedia.org/wiki/Hankou",
+    "assets/images/experiences/beijing-hutong.jpg": "https://en.wikipedia.org/wiki/Hutong",
+    "assets/images/experiences/beijing-798.jpg": "https://en.wikipedia.org/wiki/798_Art_Zone",
+    "assets/images/experiences/xian-wall.jpg": "https://en.wikipedia.org/wiki/Fortifications_of_Xi%27an",
+    "assets/images/experiences/xian-museum.jpg": "https://en.wikipedia.org/wiki/Shaanxi_History_Museum",
+    "assets/images/experiences/chengdu-kuanzhai.jpg": "https://zh.wikipedia.org/wiki/%E5%AE%BD%E7%AA%84%E5%B7%B7%E5%AD%90",
+    "assets/images/experiences/chengdu-panda.jpg": "https://en.wikipedia.org/wiki/Chengdu_Research_Base_of_Giant_Panda_Breeding",
+    "assets/images/experiences/chongqing-trails.jpg": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E5%9F%8E%E6%AD%A5%E9%81%93",
+    "assets/images/experiences/chongqing-ciqikou.jpg": "https://commons.wikimedia.org/wiki/File:Ciqikou3.JPG",
+    "assets/images/experiences/guangzhou-canton.jpg": "https://en.wikipedia.org/wiki/Canton_Tower",
+    "assets/images/experiences/guangzhou-yongqing.jpg": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E5%BA%86%E5%9D%8A",
+    "assets/images/experiences/hangzhou-longjing.jpg": "https://en.wikipedia.org/wiki/Longjing_tea",
+    "assets/images/experiences/hangzhou-canal.jpg": "https://commons.wikimedia.org/wiki/File:%E6%8B%B1%E5%AE%B8%E6%A1%A5_%E5%A4%A7%E8%BF%90%E6%B2%B3%E5%8D%97%E7%AB%AF%E6%A0%87%E5%BF%97.jpg",
+    "assets/images/experiences/jingzhou-museum.jpg": "https://commons.wikimedia.org/wiki/File:Jingzhou_Museum.jpg",
+    "assets/images/experiences/nanjing-wall.jpg": "https://en.wikipedia.org/wiki/City_Wall_of_Nanjing",
+    "assets/images/experiences/nanjing-xuanwu.jpg": "https://en.wikipedia.org/wiki/Xuanwu_Lake",
+    "assets/images/experiences/shanghai-french.jpg": "https://en.wikipedia.org/wiki/Shanghai_French_Concession",
+    "assets/images/experiences/shanghai-museum.jpg": "https://en.wikipedia.org/wiki/Shanghai_Museum"
+  },
+  "foodImages": {
+    "assets/images/foods/wuhan-0.jpg": "https://en.wikipedia.org/wiki/Hot_dry_noodles",
+    "assets/images/foods/wuhan-1.jpg": "https://en.wikipedia.org/wiki/Doupi",
+    "assets/images/foods/wuhan-2.jpg": "https://en.wikipedia.org/wiki/Mianwo",
+    "assets/images/foods/wuhan-3.jpg": "https://zh.wikipedia.org/wiki/%E6%AD%A6%E6%98%8C%E9%B1%BC",
+    "assets/images/foods/beijing-0.jpg": "https://commons.wikimedia.org/wiki/File:Peking_Duck.jpg",
+    "assets/images/foods/beijing-1.jpg": "https://en.wikipedia.org/wiki/Zhajiangmian",
+    "assets/images/foods/beijing-2.jpg": "https://en.wikipedia.org/wiki/Jianbing",
+    "assets/images/foods/beijing-3.jpg": "https://en.wikipedia.org/wiki/Tanghulu",
+    "assets/images/foods/xian-0.jpg": "https://en.wikipedia.org/wiki/Roujiamo",
+    "assets/images/foods/xian-1.jpg": "https://en.wikipedia.org/wiki/Liangpi",
+    "assets/images/foods/xian-2.jpg": "https://en.wikipedia.org/wiki/Paomo",
+    "assets/images/foods/xian-3.jpg": "https://commons.wikimedia.org/wiki/File:Biang_Biang_noodles,_May_2019.jpg",
+    "assets/images/foods/chengdu-0.jpg": "https://commons.wikimedia.org/wiki/File:Hotpot.jpg",
+    "assets/images/foods/chengdu-1.jpg": "https://en.wikipedia.org/wiki/Mapo_tofu",
+    "assets/images/foods/chengdu-2.jpg": "https://en.wikipedia.org/wiki/Dandan_noodles",
+    "assets/images/foods/chengdu-3.jpg": "https://en.wikipedia.org/wiki/Chaoshou",
+    "assets/images/foods/chongqing-0.jpg": "https://en.wikipedia.org/wiki/Chongqing_hot_pot",
+    "assets/images/foods/chongqing-1.jpg": "https://en.wikipedia.org/wiki/Chongqing_noodles",
+    "assets/images/foods/chongqing-2.jpg": "https://zh.wikipedia.org/wiki/%E9%85%B8%E8%BE%A3%E7%B2%89",
+    "assets/images/foods/chongqing-3.jpg": "https://en.wikipedia.org/wiki/Mao_xue_wang",
+    "assets/images/foods/guangzhou-0.jpg": "https://en.wikipedia.org/wiki/Dim_sum",
+    "assets/images/foods/guangzhou-1.jpg": "https://en.wikipedia.org/wiki/Wonton_noodles",
+    "assets/images/foods/guangzhou-2.jpg": "https://en.wikipedia.org/wiki/Roast_goose",
+    "assets/images/foods/guangzhou-3.jpg": "https://en.wikipedia.org/wiki/Rice_noodle_roll",
+    "assets/images/foods/hangzhou-0.jpg": "https://en.wikipedia.org/wiki/Dongpo_pork",
+    "assets/images/foods/hangzhou-1.jpg": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96%E9%86%8B%E9%B1%BC",
+    "assets/images/foods/hangzhou-2.jpg": "https://zh.wikipedia.org/wiki/%E9%BE%99%E4%BA%95%E8%99%BE%E4%BB%81",
+    "assets/images/foods/hangzhou-3.jpg": "https://zh.wikipedia.org/wiki/%E7%89%87%E5%84%BF%E5%B7%9D",
+    "assets/images/foods/nanjing-0.jpg": "https://en.wikipedia.org/wiki/Nanjing_salted_duck",
+    "assets/images/foods/nanjing-1.jpg": "https://en.wikipedia.org/wiki/Duck_blood_and_vermicelli_soup",
+    "assets/images/foods/nanjing-2.jpg": "https://en.wikipedia.org/wiki/Xiaolongbao",
+    "assets/images/foods/shanghai-0.jpg": "https://en.wikipedia.org/wiki/Xiaolongbao",
+    "assets/images/foods/shanghai-1.jpg": "https://en.wikipedia.org/wiki/Shengjian_mantou",
+    "assets/images/foods/shanghai-2.jpg": "https://en.wikipedia.org/wiki/Shanghai_fried_noodles",
+    "assets/images/foods/shanghai-3.jpg": "https://en.wikipedia.org/wiki/Red_braised_pork_belly",
+    "assets/images/foods/jingzhou-0.jpg": "https://zh.wikipedia.org/wiki/%E6%97%A9%E5%A0%82%E9%9D%A2"
+  }
+}

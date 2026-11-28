@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1137" role="img" aria-labelledby="title desc">
+  <title id="title">Multi-city network</title><desc id="desc">An abstract city skyline connected by routes and seven city nodes.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6efed"/><stop offset="1" stop-color="#cbdde4"/></linearGradient><linearGradient id="river" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#aacdd4"/><stop offset="1" stop-color="#dbe7e3"/></linearGradient></defs>
+  <rect width="1800" height="1137" fill="url(#bg)"/>
+  <g fill="none" stroke="#183b35" stroke-opacity=".09" stroke-width="3"><circle cx="1450" cy="210" r="290"/><circle cx="1450" cy="210" r="205"/><circle cx="1450" cy="210" r="120"/></g>
+  <path d="M0 790c350-100 590 55 890-20 310-78 542-23 910 90v277H0Z" fill="url(#river)"/>
+  <path d="M0 923c326-63 582 34 869-15 376-65 602-20 931 51" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="5"/>
+  <g fill="#183b35" opacity=".88">
+    <path d="M110 780V550h120v230ZM260 780V440h130v340ZM430 780V590h100v190ZM560 780V370h150v410ZM750 780V510h115v270ZM900 780V455h135v325ZM1080 780V570h105v210ZM1220 780V410h155v370ZM1410 780V535h115v245ZM1570 780V610h100v170Z"/>
+  </g>
+  <g fill="#f6f3eb" opacity=".75"><path d="M285 475h24v28h-24zM330 475h24v28h-24zM285 525h24v28h-24zM330 525h24v28h-24zM595 410h25v31h-25zM647 410h25v31h-25zM595 465h25v31h-25zM647 465h25v31h-25zM1255 450h25v31h-25zM1310 450h25v31h-25zM1255 505h25v31h-25zM1310 505h25v31h-25z"/></g>
+  <path d="M610 355V205h55v150" fill="#183b35"/><path d="M637 205V98" stroke="#183b35" stroke-width="12"/><circle cx="637" cy="98" r="13" fill="#e8663b"/>
+  <g fill="none" stroke="#e8663b" stroke-width="5" stroke-dasharray="12 13"><path d="M212 887c218-147 382-112 529-32 185 100 333 74 492-30 151-100 267-82 405 2"/></g>
+  <g fill="#e8663b" stroke="#fdfcf8" stroke-width="8"><circle cx="212" cy="887" r="22"/><circle cx="485" cy="803" r="22"/><circle cx="741" cy="855" r="22"/><circle cx="1003" cy="854" r="22"/><circle cx="1233" cy="825" r="22"/><circle cx="1424" cy="779" r="22"/><circle cx="1638" cy="827" r="22"/></g>
+  <g font-family="Arial,sans-serif" fill="#183b35"><text x="82" y="118" font-size="28" font-weight="700" letter-spacing="5">ONE NETWORK · MANY LOCAL WORLDS</text><text x="82" y="166" font-size="18" opacity=".65">Cultural companionship, built city by city.</text></g>
+</svg>
